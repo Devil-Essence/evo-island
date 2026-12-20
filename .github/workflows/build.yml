@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unpack the project
-        run: unzip -o "project (1).zip"
+        run: unzip -o *.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
